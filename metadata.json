@@ -1,0 +1,8 @@
+{
+  "name": "novas atualizaçaoes 99",
+  "description": "Foi adicionado foto do veiculo e adiçao de mais de um veiculo",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
